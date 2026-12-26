@@ -1,0 +1,17 @@
+name: MultiMuseiOS
+options:
+  bundleIdPrefix: com.multimuse
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  MultiMuseiOS:
+    type: application
+    platform: iOS
+    sources:
+      - MultiMuseiOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.multimuse.ios
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: true
+        INFOPLIST_KEY_UILaunchStoryboardName: ""
+        TARGETED_DEVICE_FAMILY: "1,2"
