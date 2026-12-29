@@ -9,9 +9,18 @@ targets:
     platform: iOS
     sources:
       - MultiMuseiOS
+    info:
+      path: MultiMuseiOS/Info.plist
+      properties:
+        CFBundleDisplayName: Multi Muse
+        UILaunchStoryboardName: ""
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.multimuse.ios
-        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: true
-        INFOPLIST_KEY_UILaunchStoryboardName: ""
         TARGETED_DEVICE_FAMILY: "1,2"
+        MARKETING_VERSION: "2.0"
+        CURRENT_PROJECT_VERSION: "2"
