@@ -9,6 +9,7 @@ targets:
     platform: iOS
     sources:
       - MultiMuseiOS
+      - Assets.xcassets
     info:
       path: MultiMuseiOS/Info.plist
       properties:
